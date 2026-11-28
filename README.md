@@ -11,8 +11,8 @@ Lecteur de musique pour **Android** et **Windows**, qui utilise ta propre musiqu
 
 Tu n'as pas besoin de retélécharger l'app à chaque nouvelle version :
 
-- **Windows** : au démarrage et toutes les 6 heures, Sonorium vérifie s'il existe une nouvelle version. Si oui, elle se télécharge en arrière-plan, puis l'app propose de redémarrer pour l'installer. Tu peux aussi lancer la vérification à la main dans **Réglages → Mises à jour**.
-- **Android** : au lancement, l'app vérifie s'il existe une nouvelle version et propose de l'installer. Il suffit de valider. Tu peux aussi vérifier à la main dans **Réglages → Mises à jour**.
+- **Windows** : au démarrage et toutes les 6 heures, Sonorium vérifie s'il existe une nouvelle version. Si oui, elle se télécharge en arrière-plan, puis l'app propose de **redémarrer l'app** (seule Sonorium redémarre, pas l'ordinateur) pour installer la mise à jour. Tu peux aussi lancer la vérification à la main dans **Réglages → Mises à jour**.
+- **Android** : au lancement, l'app vérifie s'il existe une nouvelle version et propose de l'installer. Il suffit de valider : l'installeur Android s'ouvre, et il n'y a pas de redémarrage du téléphone. Tu peux aussi vérifier à la main dans **Réglages → Mises à jour**.
 
 Les mises à jour ne sont jamais forcées : tu choisis quand les installer.
 
