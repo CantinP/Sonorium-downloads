@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.5
+
+- **Réglages qui défilent** : sur Android, les panneaux des réglages (autorisations, apparence, couleurs, sauvegarde…) se parcourent maintenant jusqu'au bout. Auparavant, la fin de la page pouvait être inaccessible.
+
+## 1.0.4
+
+- **Mise à jour Windows corrigée** : le fichier d'installation s'appelle maintenant `Sonorium-Setup-x.y.z.exe`, le même nom que celui que l'app demande lors de la mise à jour. Le téléchargement ne renvoie plus d'erreur 404.
+
+## 1.0.3
+
+- **Couleurs personnalisables** : dans les réglages, tu peux choisir l'accent, le logo, le fond, les cartes, le texte et le texte secondaire. Chaque mode (nuit et jour) a sa propre palette. Des préréglages et un retour aux couleurs d'origine sont disponibles.
+
+## 1.0.2
+
+- **Mises à jour contrôlées** : l'app demande ta permission avant de télécharger une mise à jour, puis affiche une barre de progression. Un bouton « Vérifier les mises à jour » est dans les réglages.
+- **Recherche d'artiste et de pochette** améliorée (voir 1.0.1).
+
 ## 1.0.1
 
 Recherche des pochettes et des artistes améliorée, sur Android et sur Windows.
