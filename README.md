@@ -7,6 +7,15 @@ Lecteur de musique pour **Android** et **Windows**, qui utilise ta propre musiqu
 - **Windows** : télécharge `Sonorium Setup x.y.z.exe` depuis la dernière [release](https://github.com/CantinP/Sonorium-downloads/releases/latest), puis lance-le.
 - **Android** : télécharge `Sonorium.apk` depuis la dernière [release](https://github.com/CantinP/Sonorium-downloads/releases/latest), ouvre-le et autorise l'installation depuis cette source si Android le demande.
 
+## Avertissements à l'installation
+
+Windows et Android peuvent afficher un avertissement de sécurité à l'installation, du genre « éditeur inconnu », « application dangereuse » ou « application non vérifiée ». C'est normal : Sonorium n'est pas signée par une entreprise certifiée. Les certificats qui permettent à Windows et Android de reconnaître un éditeur coûtent cher chaque année, et Sonorium est un projet gratuit. Le code est fait pour lire ta musique, il n'y a rien de caché dedans.
+
+- **Windows** : clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+- **Android** : accepte l'installation depuis cette source, puis valide. Si Google Play Protect demande son avis, choisis **Installer quand même**.
+
+Si tu n'es pas à l'aise avec ça, ne télécharge que depuis cette page.
+
 ## Mises à jour automatiques
 
 Tu n'as pas besoin de retélécharger l'app à chaque nouvelle version :
