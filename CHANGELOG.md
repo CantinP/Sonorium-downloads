@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.0.10
+
+- **Sécurité** : le PC restreint les accès réseau et les fichiers que l'interface peut lire ou supprimer. Il n'accepte que les services utilisés par l'app, et seulement des fichiers audio. La fenêtre fonctionne en mode sandbox.
+- **Mises à jour** : le téléphone cherche un APK dans les dix dernières releases. Une release sans APK ne bloque plus la détection. Le PC lit toujours la release « latest », qui contient le fichier de mise à jour.
+- **Android** : la sauvegarde automatique du compte Google est désactivée pour les données de l'app.
+- **Dépendances** : mises à jour de sécurité pour la transcription et la lecture des métadonnées.
+
+## 1.0.9
+
+- **Normalisation** : plus de silence au changement de titre.
+
+## 1.0.8
+
+- **Normalisation du volume** sur Android, comme sur Windows.
+
+## 1.0.7
+
+- **Sécurité** : sauvegarde automatique Android désactivée. Mise à jour des dépendances de build du téléphone.
+- **Mises à jour** : la release APK ne devient plus la release « latest », pour que la mise à jour Windows trouve toujours son fichier.
+
+## 1.0.6
+
+- **Mise à jour Android** : correction de la détection d'une version plus récente.
+- **Réglages** : le défilement des réglages Android est corrigé.
+
 ## 1.0.5
 
 - **Réglages qui défilent** : sur Android, les panneaux des réglages (autorisations, apparence, couleurs, sauvegarde…) se parcourent maintenant jusqu'au bout. Auparavant, la fin de la page pouvait être inaccessible.
