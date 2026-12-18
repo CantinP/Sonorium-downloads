@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.12
+
+Son et confort d'utilisation, sur Android et sur Windows.
+
+- **Fondu entre les titres** : le volume monte et descend de façon continue, sans paliers. La courbe suit l'oreille : le son ne tombe plus d'un coup à la fin.
+- **Android en arrière-plan** : le fondu et la normalisation fonctionnent aussi écran éteint. Le titre suivant ne joue plus presque en silence après un fondu.
+- **Normalisation** : plus de silence ni de début de morceau écrasé. Le niveau d'un titre déjà mesuré s'applique tout de suite. Pour un titre jamais mesuré, le volume s'ajuste en douceur au lieu de sauter. Les deux titres suivants sont mesurés à l'avance.
+- **Réglages** : le fondu (désactivé, 3 s ou 6 s) et la normalisation (activée ou désactivée) se choisissent avec des boutons qui montrent toutes les options.
+- **Tri** : « Titre 2 » passe avant « Titre 10 ». Sur Windows, le tri par artiste range ensuite par album, puis par titre.
+- **Recherche Android** : sans accents (« angele » trouve « Angèle »).
+- **Windows** : le bouton de lecture aléatoire montre s'il est activé, et la barre de recherche est plus large.
+
+## 1.0.11
+
+- **Publication** : les builds ne s'arrêtent plus quand le quota de stockage de GitHub est atteint.
+
 ## 1.0.10
 
 - **Sécurité** : le PC restreint les accès réseau et les fichiers que l'interface peut lire ou supprimer. Il n'accepte que les services utilisés par l'app, et seulement des fichiers audio. La fenêtre fonctionne en mode sandbox.
