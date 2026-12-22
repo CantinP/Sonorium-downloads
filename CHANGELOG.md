@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.1.0
+
+Nouvelle interface et nouveaux menus, sur Android et sur Windows.
+
+**Nouveautés**
+
+- **Forme d'onde** : la barre de lecture montre le son du titre. Fais-la glisser pour te déplacer.
+- **Menus par titre** : clic droit sur Windows, trois points sur Android. Lire ensuite, ajouter à une playlist, étiquettes, modifier, aller à l'artiste.
+- **Artistes et dossiers** sur les deux apps, et **albums** sur Windows.
+- **Playlists** : renommer, réordonner, enregistrer la file en playlist, et modifier les règles d'une playlist intelligente. Trois listes de plus : écoutés récemment, les plus écoutés, ajoutés récemment.
+- **Minuterie** : choix de la durée dans un menu. Le son baisse doucement avant l'arrêt.
+- **Paroles** : toucher une ligne va au passage. La recherche en ligne trouve plus de titres.
+- **Annuler** : après une suppression de playlist, un retrait ou une file vidée.
+- **Windows** : lecture en grand avec paroles (touche F), raccourcis clavier, file d'attente à glisser, dossiers à masquer, bibliothèque affichée dès le lancement.
+- **Android** : barre d'onglets en bas, réglages rangés par rubriques, actualisation en tirant la liste, sauvegarde dans un vrai fichier.
+
+**Corrections**
+
+- **Windows** : un titre dont le nom contient « call », « voice » ou « signal » (« Call Me Maybe ») n'est plus exclu de la bibliothèque.
+- **Windows** : « Répéter tout » fonctionne avec un seul titre. Un fichier introuvable est signalé et le suivant démarre.
+- **Windows** : supprimer un titre le met à la corbeille, au lieu de l'effacer définitivement.
+- **Windows** : les données sont écrites sans risque de fichier abîmé si le PC s'éteint.
+- **Android** : un nom de fichier contenant « % » ne bloque plus toute la bibliothèque.
+- **Android** : la musique se met en pause pendant un appel. L'analyse du tempo ne fige plus l'app.
+- **Android** : textes illisibles du mode jour corrigés. Le bouton retour revient d'un écran au lieu de quitter l'app.
+- **Aléatoire** : le désactiver rend l'ordre d'origine de la liste.
+- **Minuterie « fin du titre »** : changer de titre à la main ne coupe plus la lecture.
+- **Statistiques** : une écoute compte à partir de 20 secondes. Passer un titre ne compte plus.
+
 ## 1.0.12
 
 Son et confort d'utilisation, sur Android et sur Windows.
