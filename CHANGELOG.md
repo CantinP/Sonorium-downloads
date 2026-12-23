@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1
+
+Windows uniquement.
+
+- **Transcription des paroles réparée** : elle échouait depuis la 1.0.10. Le moteur est maintenant livré avec l'app, au lieu d'être téléchargé à chaque installation.
+- **Détection automatique de la langue** : elle prenait toujours l'anglais. La langue est maintenant reconnue sur un extrait du titre.
+- **Passages instrumentaux** : ils ne font plus échouer la transcription de toute la chanson.
+
 ## 1.1.0
 
 Nouvelle interface et nouveaux menus, sur Android et sur Windows.
